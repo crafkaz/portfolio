@@ -11,7 +11,7 @@ Personal portfolio website built with Next.js and Chakra UI.
 - [TypeScript](https://typescriptlang.org/) - Type safety
 - [Vitest](https://vitest.dev/) + Testing Library - Unit and component tests
 - [Playwright](https://playwright.dev/) - Browser tests
-- [Bun](https://bun.com/) 1.4.5 (runtime and package manager)
+- [Bun](https://bun.com/) 1.5.0 (runtime and package manager)
 
 ## Development
 
